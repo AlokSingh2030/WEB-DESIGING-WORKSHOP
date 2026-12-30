@@ -1,0 +1,68 @@
+
+/* FocusFlow - Main Styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6fb;
+    color: #222;
+    min-height: 100vh;
+}
+
+header {
+    background: #242b45;
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 16px;
+    color: #cbd5e1;
+}
+
+main {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 25px;
+}
+
+.dashboard {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.dashboard h2 {
+    margin-bottom: 15px;
+    color: #242b45;
+}
+
+.dashboard p {
+    color: #64748b;
+    line-height: 1.6;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 28px;
+    }
+
+    main {
+        margin: 20px auto;
+        padding: 15px;
+    }
+}
+
+
